@@ -1,0 +1,63 @@
+body {
+    background: #7d7272;
+}
+
+.fifa-card {
+    width: 260px;
+    border-radius: 20px;
+    background: radial-gradient(circle at top, #1e3c72, #0f2027);
+    border: 4px solid gold;
+    color: white;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+}
+
+.card-top {
+    padding: 15px;
+}
+
+.rating {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.position {
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.player-img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.player-name {
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.stat-label {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.progress {
+    height: 8px;
+    background: rgba(255, 255, 255, 0.2);
+    margin-bottom: 8px;
+}
+
+.progress-bar {
+    font-size: 9px;
+}
+
+.card-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 30px;
+}
